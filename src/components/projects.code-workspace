@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "projects",
+			"path": "../../../../../../Downloads/projects/projects"
+		},
+		{
+			"name": "4-JavaScript Development Tools and React",
+			"path": "../../.."
+		}
+	],
+	"settings": {
+		"chat.disableAIFeatures": false
+	}
+}
